@@ -1,0 +1,16 @@
+{
+  "tag": "network",
+  "norm": 1.0,
+  "energy_per_site": -0.2066313580912713,
+  "ed_energy_per_site": -0.20665549981336281,
+  "error_per_site": 2.4141722091503004e-05,
+  "fidelity": 0.9998809146586698,
+  "residual": 0.09649459033817435,
+  "double": 0.00814131703032138,
+  "mzz2": 0.05799348406141697,
+  "lowest_ed_momentum": [
+    0,
+    0
+  ],
+  "inequivalent_ed_sectors": 6
+}

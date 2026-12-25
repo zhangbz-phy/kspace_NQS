@@ -87,3 +87,7 @@ python -m kspace_nqs.run c1 --init runs/c1-s0/latest.npz --singlet --chains 256 
 命令行目前面向单设备，支持偶数边长的半填充方格。8×8、10×10 的收敛性和多卡耗时需另行验证。仓库不包含训练数据、历史检查点或集群配置。
 
 `linear.py` 中的两个线性层函数源自 LaQX。相应版权和 MIT 许可见 [LICENSE-LaQX.txt](LICENSE-LaQX.txt)。
+
+## 方格 Hubbard 冻结态与 DMRG
+
+下载 6×6、8×8、10×10 的动量配对态，以及经过 ED 核验的 4×4 NTB 权重。目录内还提供 SU(2) DMRG 代码、能量对照与波函数读取示例。[实验结果与使用说明](benchmarks/square_hubbard/README.md)
