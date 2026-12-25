@@ -221,3 +221,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local VMC runs, compiled kernels and checkpoints
+runs/
+results/
+*.pkl
+*.npz
+*.npy
+*.jsonl
+*.log
+.jax_cache/
+.ruff_cache/
