@@ -90,4 +90,6 @@ python -m kspace_nqs.run c1 --init runs/c1-s0/latest.npz --singlet --chains 256 
 
 ## 方格 Hubbard 冻结态与 DMRG
 
+[![两次更新：首次发布配对态、NTB、π-flux 和 DMRG；本次加入随机初态与投影续训。](benchmarks/square_hubbard/update_summary.svg)](benchmarks/square_hubbard/README.md#随机初始化与投影续训)
+
 下载 6×6、8×8、10×10 的动量配对态，以及经过 ED 核验的 4×4 NTB 权重。目录内还提供 SU(2) DMRG 代码、能量对照与波函数读取示例。[实验结果与使用说明](benchmarks/square_hubbard/README.md)

@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84" role="img" aria-labelledby="title desc">
+  <title id="title">两次 Hubbard 结果更新</title>
+  <desc id="desc">首次上传动量配对态、4×4 NTB、π-flux 对照及 DMRG 代码。本次补齐 4×4 随机初态与投影续训，最终保真度为 0.979905。</desc>
+  <g font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#d44747">
+    <text x="4" y="28">首次上传　动量配对态、4×4 NTB、π-flux 对照与 DMRG 代码。</text>
+    <text x="4" y="64">本次更新　补齐 4×4 随机初态与投影续训；末态对 ED 的保真度为 0.979905。</text>
+  </g>
+</svg>

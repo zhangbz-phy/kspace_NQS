@@ -1,0 +1,15 @@
+{
+  "step": 385,
+  "energy_per_site": -0.20588591513136117,
+  "residual_total": 0.18279094686358,
+  "fidelity": 0.9799053344593275,
+  "spin_squared_action_norm": 3.022349663666563e-14,
+  "dimension": 10353252,
+  "symmetry_orbits": 1309340,
+  "pack_error_l2": 2.536286534482532e-08,
+  "checkpoint_probe_relative_error": 0.0,
+  "vmc_raw_norm": {
+    "0": 1554.4022088703985,
+    "20000": 197059.46604041156
+  }
+}
