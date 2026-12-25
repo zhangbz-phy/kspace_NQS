@@ -90,6 +90,8 @@ python -m kspace_nqs.run c1 --init runs/c1-s0/latest.npz --singlet --chains 256 
 
 ## 方格 Hubbard 冻结态与 DMRG
 
-[![三条结论：动量配对初态可作能量基线；4×4 随机 NTB 经投影与续训达到 97.99% 的 ED 基态保真度；6×6 已得到可供续训的低能动量配对态。](benchmarks/square_hubbard/update_summary.svg)](benchmarks/square_hubbard/README.md#实验结论)
+1. [动量配对初态可作为能量基线。](benchmarks/square_hubbard/README.md#动量配对态) 相比手工构造并做一步跃迁修正的 [π-flux 初态](benchmarks/square_hubbard/pi_flux/results/pi_flux.csv)，6×6、8×8、10×10 的每格能量分别低 0.0322t、0.0466t、0.0645t。
+2. [4×4 NTB 经对称性投影和续训，可以得到高保真度的基态近似。](benchmarks/square_hubbard/README.md#随机初始化与投影续训) 随机初态训练 20,000 步后，ED 基态保真度为 1.85%；同一末态投影到 A₁、S=0 后升至 25.04%，再训练 385 步达到 97.99%。
+3. [6×6 的 NTB 训练效果有限，低能动量配对态可作为续训起点。](benchmarks/square_hubbard/pairing/L6_energy.json) 独立样本测得每格能量为 (−0.20252 ± 0.00026)t。[下载 6×6 配对态检查点](benchmarks/square_hubbard/pairing/L6_direct.npz)
 
 下载 6×6、8×8、10×10 的动量配对态，以及经过 ED 核验的 4×4 NTB 权重。目录内还提供 SU(2) DMRG 代码、能量对照与波函数读取示例。[实验结果与使用说明](benchmarks/square_hubbard/README.md)
