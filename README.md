@@ -90,6 +90,6 @@ python -m kspace_nqs.run c1 --init runs/c1-s0/latest.npz --singlet --chains 256 
 
 ## 方格 Hubbard 冻结态与 DMRG
 
-[![直接配对初态在三个尺寸的每格能量均低于一步修正的 π-flux 初态。4×4 随机 NTB 的 ED 保真度经投影和续训从 1.85% 升至 25.04%、97.99%。](benchmarks/square_hubbard/update_summary.svg)](benchmarks/square_hubbard/README.md#随机初始化与投影续训)
+[![三条结论：动量配对初态可作能量基线；4×4 随机 NTB 经投影与续训达到 97.99% 的 ED 基态保真度；6×6 已得到可供续训的低能动量配对态。](benchmarks/square_hubbard/update_summary.svg)](benchmarks/square_hubbard/README.md#实验结论)
 
 下载 6×6、8×8、10×10 的动量配对态，以及经过 ED 核验的 4×4 NTB 权重。目录内还提供 SU(2) DMRG 代码、能量对照与波函数读取示例。[实验结果与使用说明](benchmarks/square_hubbard/README.md)
