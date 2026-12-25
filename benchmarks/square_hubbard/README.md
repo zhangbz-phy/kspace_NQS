@@ -1,4 +1,4 @@
-﻿# 方格 Hubbard 模型的变分态与基准
+# 方格 Hubbard 模型的变分态与基准
 
 所有结果采用周期边界、半填充、最近邻跃迁 $t=1$、两条对角线跃迁 $t'=1/\sqrt{2}$ 和 $U=24$。能量均为每格 $E/(L^2t)$。本目录保存此前实验的冻结态、测量和独立读取代码。仓库主程序的默认哈密顿量参数略有差别，对照时请显式指定参数。
 
@@ -49,6 +49,8 @@ up_sites = np.arange(18)
 print(state.filter(up_k, down_k))
 print(state.summand(up_k, down_k, up_sites))
 ```
+
+投影配对波函数和动能滤波在 Hubbard 变分研究中都有先例。[量子数投影与配对态，Tahara 与 Imada](https://doi.org/10.1143/JPSJ.77.114701) · [非对角变分算符，Yanagisawa 等](https://doi.org/10.1143/JPSJ.67.3867) · [二维 Hubbard 变分态，Baeriswyl 等](https://doi.org/10.1088/1367-2630/11/7/075010)。
 
 ## 4×4 动量 NTB
 
