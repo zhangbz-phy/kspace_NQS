@@ -1,8 +1,10 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="840" height="84" viewBox="0 0 840 84" role="img" aria-labelledby="title desc">
-  <title id="title">两次 Hubbard 结果更新</title>
-  <desc id="desc">首次上传动量配对态、4×4 NTB、π-flux 对照及 DMRG 代码。本次补齐 4×4 随机初态与投影续训，最终保真度为 0.979905。</desc>
-  <g font-family="system-ui, sans-serif" font-size="18" font-weight="600" fill="#d44747">
-    <text x="4" y="28">首次上传　动量配对态、4×4 NTB、π-flux 对照与 DMRG 代码。</text>
-    <text x="4" y="64">本次更新　补齐 4×4 随机初态与投影续训；末态对 ED 的保真度为 0.979905。</text>
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="830" height="112" viewBox="0 0 830 112" role="img" aria-labelledby="title description">
+  <title id="title">两次 Hubbard 实验的结论</title>
+  <desc id="description">在三个尺寸上，直接构造的动量配对初态均比一步修正的 π-flux 初态能量低。4×4 随机 NTB 训练 20,000 步仅有 1.85% 的 ED 保真度；投影后升至 25.04%，再训练 385 步达到 97.99%。</desc>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#d44747">
+    <text x="4" y="22" font-weight="700">配对初态在 6×6、8×8、10×10 上的能量均低于一步修正的 π-flux 初态。</text>
+    <text x="4" y="46">三个尺寸的每格能量分别低 0.0322t、0.0466t、0.0645t，均为动量优化前的比较。</text>
+    <text x="4" y="81" font-weight="700">4×4 随机 NTB 训练 20,000 步后，与 ED 的保真度仅为 1.85%。</text>
+    <text x="4" y="105">同一末态投影到 A₁、S=0 后升至 25.04%；再训练 385 步达到 97.99%。</text>
   </g>
 </svg>
